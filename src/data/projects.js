@@ -123,4 +123,48 @@ export const projects = [
       screenshots: [],
     },
   },
+  {
+    id: "parking-management-system",
+    title: "Parking Management System",
+    description:
+      "It is a platform to manage and monetize parking areas inside residential societies that connects societies, residents, visitors, and the platform admin on one system, covering the entire flow from society onboarding, slot setup, and booking to entry/exit, payment, and reporting.",
+
+    technologies: [
+      "React.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "PHP",
+      "Laravel",
+    ],
+
+    image: "/parkingManagementSystem.png",
+    github: "https://github.com/H123emt/Parking-Management-System",
+    liveDemo: null,
+    featured: true,
+    detailedContent: {
+      overview:
+        "The Parking Management System is a full-stack platform designed to manage and monetize parking areas inside residential societies. It connects societies, residents, visitors, and the platform admin in one unified system—covering society onboarding, slot setup, booking, entry/exit tracking, payments, and reporting.",
+
+      problem:
+        "Residential societies often struggle to efficiently allocate, monitor, and monetize underutilized parking spaces while coordinating between residents, visiting guests, and society administrators using manual or disconnected processes.",
+
+      solution:
+        "Built a centralized, role-based parking management platform with a React and TypeScript frontend backed by a Laravel REST API, streamlining the end-to-end workflow from society onboarding and slot configuration to visitor booking, gate entry/exit, payment processing, and analytics reporting.",
+
+      architecture:
+        "Developed with React.js, TypeScript, and Tailwind CSS for a responsive, type-safe frontend, paired with PHP and Laravel on the backend to power role-based access control, booking workflows, payment handling, and RESTful API endpoints.",
+
+      features: [
+        "Society onboarding and parking slot setup",
+        "Unified portal for societies, residents, visitors, and platform admin",
+        "Parking slot booking and availability management",
+        "Vehicle entry and exit tracking",
+        "Integrated payment processing and parking monetization",
+        "Reporting and analytics for society operations",
+        "Type-safe frontend built with React.js and TypeScript",
+        "RESTful backend API powered by PHP and Laravel with Tailwind CSS UI",
+      ],
+      screenshots: [],
+    },
+  },
 ];
