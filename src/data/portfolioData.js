@@ -10,8 +10,8 @@ export const personalInfo = {
   email: "hemantasarangi737@example.com",
   location: "Bhubaneswar, Odisha",
   availableForWork: true,
-  resumeFile: "/Hemanta_Sarangi_CV.pdf", 
-  profileImage: "/My_pic.jpg", 
+  resumeFile: "/Hemanta_Sarangi_CV.pdf",
+  profileImage: "/My_pic.jpg",
   social: {
     linkedin: "https://www.linkedin.com/in/hemanta-sarangi-42b0a1281",
     github: "https://github.com/H123emt",
@@ -24,7 +24,7 @@ export const stats = [
 ];
 
 export const aboutParagraphs = [
-  "As a Software Developer with 1 year of experience in Frontend development I posses a strong foundation in both frontend and backend Development and relevant technologies. My academic journey culminated in a Master of Computer Applications (MCA), equipping me with the knowledge to build robust, user-centric applications. Eager to being my career in the technology industry and utilize the skill and knowledge which I gained throughout my studies and experience.",
+  "As a Software Developer with 1 year of experience in Full-Stack development I posses a strong foundation in both frontend and backend Development and relevant technologies. My academic journey culminated in a Master of Computer Applications (MCA), equipping me with the knowledge to build robust, user-centric applications. Eager to being my career in the technology industry and utilize the skill and knowledge which I gained throughout my studies and experience.",
   "I am seeking a challenging and dynamic role where I can contribute to the development of innovative solutions dedicated to insuring the integrity of information system and continuously learn and grow as a professional.",
   " I am particularly interested in opportunities that involve technology for increasing customer satisfaction and market development.",
 ];
@@ -38,14 +38,14 @@ export const skillGroups = [
   {
     category: "Backend",
     icon: "Server",
-    skills: ["java", "Node.js", "Express","PHP","REST APIs", "WebSockets"],
+    skills: ["java", "Node.js", "Express", "PHP", "REST APIs", "WebSockets"],
   },
   {
     category: "Database",
     icon: "Database",
-    skills: ["MySQL", "MongoDB","PostgreSQL"],
+    skills: ["MySQL", "MongoDB", "PostgreSQL"],
   },
- 
+
   {
     category: "Tools",
     icon: "Wrench",
@@ -54,14 +54,14 @@ export const skillGroups = [
 ];
 
 export const experiences = [
-   {
+  {
     id: 1,
     company: "Seeree services pvt ltd",
     role: "Full-Stack Developer intern",
     duration: "Jul 2024 – Dec 2024",
     location: "Bhubaneswar,Odisha",
     description:
-      "Gained hands-on experience in full-stack development by building responsive user interfaces, developing backend functionality, and working with databases in real-world projects.",   
+      "Gained hands-on experience in full-stack development by building responsive user interfaces, developing backend functionality, and working with databases in real-world projects.",
   },
   {
     id: 2,
@@ -72,4 +72,39 @@ export const experiences = [
     description:
       "Developed responsive frontend interfaces using React.js, collaborating with senior developers and designers to improve user experience and application performance.",
   }
+];
+
+export const education = [
+  {
+    id: "10th",
+    level: "10th",
+    degree: "Matriculation (10th)",
+    institution: "NBB Gov High School",
+    score: "77.33%",
+    duration: "2018",
+  },
+  {
+    id: "12th",
+    level: "12th",
+    degree: "Higher Secondary (+2 Science)",
+    institution: "Hitech +2 Science HS School",
+    score: "75%",
+    duration: "2018 – 2020",
+  },
+  {
+    id: "bsc",
+    level: "BSc",
+    degree: "BSc. Physics",
+    institution: "Chitalo Degree Mahavidyalaya",
+    score: "7.43 CGPA",
+    duration: "2020 – 2023",
+  },
+  {
+    id: "mca",
+    level: "MCA",
+    degree: "Master of Computer Applications (MCA)",
+    institution: "NIIS Institute of Business Administration",
+    score: "8.32 CGPA",
+    duration: null,
+  },
 ];
