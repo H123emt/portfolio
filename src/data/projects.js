@@ -54,7 +54,7 @@ export const projects = [
       "A comprehensive education management platform designed to streamline academic administration, including student enrollment, attendance tracking, faculty management, grade management, and class scheduling.",
     technologies: ["Java", "MySQL", "HTML", "CSS", "JavaScript"],
 
-    image: null,
+    image: "/LMS.png",
     github: "https://github.com/H123emt/Education_Management_System",
     liveDemo: null,
     featured: false,
@@ -95,7 +95,7 @@ export const projects = [
 
     image: "/homestay1.png",
     github: "https://github.com/H123emt",
-    liveDemo: null,
+    liveDemo: "https://home-stay-website-1lkw.vercel.app/",
     featured: false,
     detailedContent: {
       overview:
@@ -163,6 +163,50 @@ export const projects = [
         "Reporting and analytics for society operations",
         "Type-safe frontend built with React.js and TypeScript",
         "RESTful backend API powered by PHP and Laravel with Tailwind CSS UI",
+      ],
+      screenshots: [],
+    },
+  },
+  {
+    id: "online-quiz-system",
+    title: "Online Quiz System",
+    description:
+      "An online Quiz System is a web-based software that lets users create, manage, and take quizzes remotely. It tracks scores, and provides instant results to make learning and assessments faster and interactive.",
+
+    technologies: [
+      "React.js",
+      "JavaScript",
+      "Tailwind CSS",
+      "PHP",
+      "Laravel",
+    ],
+
+    image: "/quizapp.webp",
+    github: "https://github.com/H123emt/quiz-app",
+    liveDemo: null,
+    featured: true,
+    detailedContent: {
+      overview:
+        "The Online Quiz System is a full-stack web-based assessment platform that enables users to create, manage, and take quizzes remotely. It automatically tracks scores and delivers instant results to make learning and evaluations faster and more interactive.",
+
+      problem:
+        "Conducting paper-based or manual assessments is time-consuming, delays feedback for learners, and makes it difficult for educators or organizers to manage question banks and track participant scores remotely.",
+
+      solution:
+        "Developed an interactive online quiz platform with a React.js and JavaScript frontend backed by a PHP and Laravel API, allowing creators to build and manage quizzes while participants take assessments remotely and receive instant scorecards.",
+
+      architecture:
+        "Built using React.js, JavaScript, and Tailwind CSS for a responsive, interactive user interface, paired with PHP and Laravel on the backend to handle quiz management, question storage, score evaluation, and RESTful API endpoints.",
+
+      features: [
+        "Remote quiz creation, editing, and management",
+        "Interactive quiz-taking interface for participants",
+        "Automated score tracking and instant result generation",
+        "Question and answer management via Laravel backend",
+        "Fast, responsive UI styled with Tailwind CSS",
+        "Component-based frontend built with React.js and JavaScript",
+        "RESTful API integration between React frontend and PHP/Laravel backend",
+        "Streamlined workflow for faster learning and assessments",
       ],
       screenshots: [],
     },
