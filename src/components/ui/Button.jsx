@@ -23,6 +23,7 @@ export default function Button({
   iconPosition = "left",
   href,
   target,
+  download,
   onClick,
   disabled,
   className = "",
@@ -46,6 +47,7 @@ export default function Button({
       <motion.a
         href={href}
         target={target}
+        download={download}
         rel={target === "_blank" ? "noopener noreferrer" : undefined}
         className={classes}
         whileHover={{ scale: 1.03 }}
