@@ -33,7 +33,7 @@ export const skillGroups = [
   {
     category: "Frontend",
     icon: "Monitor",
-    skills: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Redux", "GraphQL"],
+    skills: ["React.js", "Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Redux"],
   },
   {
     category: "Backend",
