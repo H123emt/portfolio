@@ -4,7 +4,7 @@
 export const projects = [
   {
     id: "fit-dish",
-    title: "FIT-DISH",
+    title: "Diet Plan App",
     description:
       "A smart diet planning application that helps users create weekly, monthly, or yearly meal plans based on their budget, health conditions, and fitness goals such as weight loss, weight gain, or maintaining a healthy lifestyle.",
 
@@ -18,12 +18,12 @@ export const projects = [
     ],
 
     image: "/fitdish1.png",
-    github: "https://github.com/H123emt/fit_dish",
-    liveDemo: "https://fit-dish.vercel.app/",
+    github: "https://github.com/H123emt/Diet_Plan_App",
+    liveDemo: "https://diet-plan-app-theta.vercel.app/",
     featured: true,
     detailedContent: {
       overview:
-        "FIT-DISH is a full-stack diet planning platform designed to provide personalized meal recommendations based on a user's budget, health conditions, and fitness objectives. The system helps users maintain healthier eating habits through structured and customizable meal plans.",
+        "This is a full-stack diet planning platform designed to provide personalized meal recommendations based on a user's budget, health conditions, and fitness objectives. The system helps users maintain healthier eating habits through structured and customizable meal plans.",
 
       problem:
         "Many individuals struggle to create affordable and nutritionally balanced diet plans that align with their health conditions and fitness goals. Existing solutions often lack personalization and budget-aware recommendations.",
