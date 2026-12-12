@@ -61,7 +61,7 @@ export const experiences = [
     duration: "April,2025 - March,2026",
     location: "Bhubaneswar,Odisha",
     description:
-      "Developed responsive frontend interfaces using React.js, collaborating with senior developers and designers to improve user experience and application performance.",
+      "Developed full-stack web solutions from database design to responsive UI, partnering with senior developers and designers to deliver seamless user experiences and high-performing applications.",
   },
   {
     id: 2,
