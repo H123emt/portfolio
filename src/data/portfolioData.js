@@ -54,24 +54,25 @@ export const skillGroups = [
 ];
 
 export const experiences = [
-  {
+    {
     id: 1,
-    company: "Seeree services pvt ltd",
-    role: "Full-Stack Developer intern",
-    duration: "Jul 2024 – Dec 2024",
-    location: "Bhubaneswar,Odisha",
-    description:
-      "Gained hands-on experience in full-stack development by building responsive user interfaces, developing backend functionality, and working with databases in real-world projects.",
-  },
-  {
-    id: 2,
     company: "Visital Technologies",
     role: "Full-Stack Developer",
     duration: "April,2025 - March,2026",
     location: "Bhubaneswar,Odisha",
     description:
       "Developed responsive frontend interfaces using React.js, collaborating with senior developers and designers to improve user experience and application performance.",
+  },
+  {
+    id: 2,
+    company: "Seeree services pvt ltd",
+    role: "Full-Stack Developer intern",
+    duration: "Jul 2024 – Dec 2024",
+    location: "Bhubaneswar,Odisha",
+    description:
+      "Gained hands-on experience in full-stack development by building responsive user interfaces, developing backend functionality, and working with databases in real-world projects.",
   }
+
 ];
 
 export const education = [
