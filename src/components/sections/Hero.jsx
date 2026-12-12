@@ -133,7 +133,7 @@ export default function Hero() {
                 animate={{ y: [0, -8, 0] }}
                 transition={{ duration: 3, ease: "easeInOut", repeat: Infinity }}
               >
-                0-1 year
+                1+ year
               </motion.div>
 
               <motion.div
