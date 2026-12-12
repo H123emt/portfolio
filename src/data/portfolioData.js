@@ -66,7 +66,7 @@ export const experiences = [
   {
     id: 2,
     company: "Visital Technologies",
-    role: "MERN stack Developer",
+    role: "Full-Stack Developer",
     duration: "April,2025 - March,2026",
     location: "Bhubaneswar,Odisha",
     description:
