@@ -19,7 +19,7 @@ export const personalInfo = {
 };
 
 export const stats = [
-  { label: "Years Experience", value: "1" },
+  { label: "Years Experience", value: "1+" },
   { label: "Projects", value: "10+" },
 ];
 
