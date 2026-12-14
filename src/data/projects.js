@@ -211,4 +211,49 @@ export const projects = [
       screenshots: [],
     },
   },
+  {
+    id: "docmind-ai",
+    title: "DocMind AI",
+    description:
+      "An intelligent document assistant that lets users upload documents, ask questions in natural language, get accurate answers with source references, and interact through voice commands and spoken responses.",
+
+    technologies: [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "Groq AI",
+      "Gemini AI",
+    ],
+
+    image: "/docmind-ai.png",
+    github: "https://github.com/H123emt/DocMind-AI",
+    liveDemo: "https://docmind-ai-sooty.vercel.app/",
+    featured: true,
+    detailedContent: {
+      overview:
+        "DocMind AI is a full-stack intelligent document assistant built on the MERN stack and integrated with Groq AI and Gemini AI. It allows users to upload documents, index them into a knowledge base, ask questions in natural language, receive accurate answers with source references, and interact hands-free using voice commands and spoken responses.",
+
+      problem:
+        "Searching through lengthy documents and knowledge bases manually is slow and error-prone, and standard chat tools often lack grounded source citations or accessible voice interaction.",
+
+      solution:
+        "Built an enterprise-style RAG and voice knowledge workspace where users can upload and index documents, query them in natural language with grounded source references, and converse naturally using voice commands and spoken responses powered by Groq AI and Gemini AI.",
+
+      architecture:
+        "Built using the MERN stack (MongoDB, Express.js, React.js, Node.js) with Groq AI and Gemini AI integrations for fast natural-language reasoning, document chunking/indexing, source-cited responses, and voice command/response workflows.",
+
+      features: [
+        "Document upload, chunking, and knowledge base indexing",
+        "Natural language Q&A over uploaded documents",
+        "Accurate AI answers with source references",
+        "Voice commands and spoken AI responses",
+        "Dashboard tracking documents, indexed status, and chat history",
+        "Full-stack MERN architecture (MongoDB, Express.js, React.js, Node.js)",
+        "Dual AI integration with Groq AI and Gemini AI",
+        "Dedicated AI Assistant workspace and conversation history",
+      ],
+      screenshots: [],
+    },
+  },
 ];
