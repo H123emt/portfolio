@@ -38,12 +38,17 @@ export const skillGroups = [
   {
     category: "Backend",
     icon: "Server",
-    skills: ["java", "Node.js", "Express", "PHP", "REST APIs", "WebSockets"],
+    skills: ["java", "Node.js", "PHP", "REST APIs", "WebSockets"],
   },
   {
     category: "Database",
     icon: "Database",
     skills: ["MySQL", "MongoDB", "PostgreSQL"],
+  },
+  {
+    category: "Frameworks",
+    icon: "Wrench",
+    skills: ["Express js","Laravel", "Spring-Boot"],
   },
 
   {
