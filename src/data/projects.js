@@ -256,4 +256,48 @@ export const projects = [
       screenshots: [],
     },
   },
+  {
+    id: "employee-management",
+    title: "Employee Management",
+    description:
+      "A modern platform for managing employees, attendance, leaves, payroll, and recruitment. Provides role-based dashboards for Super Admin, HR Admin, Managers, and Employees. Streamlines HR operations with centralized employee management and analytics.",
+
+    technologies: [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js",
+      "Tailwind CSS",
+    ],
+
+    image: "/employee-management.png",
+    github: "https://github.com/H123emt/Employee-Management",
+    liveDemo: null,
+    featured: true,
+    detailedContent: {
+      overview:
+        "Employee Management is a full-stack HR and workforce management platform built on the MERN stack and Tailwind CSS. It centralizes employee records, departments, attendance, leave requests, payroll, recruitment, performance, and reporting with dedicated role-based dashboards for Super Admin, HR Admin, Managers, and Employees.",
+
+      problem:
+        "Organizations often rely on fragmented tools or manual spreadsheets to track employee records, attendance, leave approvals, payroll, and hiring, creating administrative overhead and limited visibility across teams.",
+
+      solution:
+        "Built a unified, role-based employee management platform that streamlines day-to-day HR workflows—offering real-time dashboards, department headcount and attendance tracking, leave approvals, payroll oversight, recruitment, and company announcements in one place.",
+
+      architecture:
+        "Developed with React.js and Tailwind CSS for a clean, responsive dashboard UI, backed by Node.js, Express.js, and MongoDB for role-based access control, RESTful APIs, and centralized workforce data storage.",
+
+      features: [
+        "Role-based dashboards for Super Admin, HR Admin, Managers, and Employees",
+        "Centralized employee and department management",
+        "Attendance tracking and leave request approvals",
+        "Payroll management and monthly payroll overview",
+        "Recruitment, performance tracking, and HR reports",
+        "Company announcements and upcoming holidays calendar",
+        "Full-stack MERN architecture (MongoDB, Express.js, React.js, Node.js)",
+        "Modern, responsive UI styled with Tailwind CSS",
+      ],
+      screenshots: [],
+    },
+  },
 ];
