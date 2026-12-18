@@ -272,7 +272,7 @@ export const projects = [
 
     image: "/employee-management.png",
     github: "https://github.com/H123emt/Employee-Management",
-    liveDemo: null,
+    liveDemo: "https://frontend-ecru-one-42.vercel.app/login",
     featured: true,
     detailedContent: {
       overview:
