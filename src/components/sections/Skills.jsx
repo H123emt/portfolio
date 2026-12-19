@@ -1,12 +1,12 @@
 import { motion } from "framer-motion";
 import {
-  Monitor, Server, Database, Cloud, GitBranch, Wrench,
+  Monitor, Server, Database, Cloud, GitBranch, Wrench, Sparkles,
 } from "lucide-react";
 import SectionHeading from "../ui/SectionHeading";
 import { StaggerContainer, StaggerItem } from "../ui/AnimatedContainer";
 import { skillGroups } from "../../data/portfolioData";
 
-const iconMap = { Monitor, Server, Database, Cloud, GitBranch, Wrench };
+const iconMap = { Monitor, Server, Database, Cloud, GitBranch, Wrench, Sparkles };
 
 function SkillGroup({ group, index }) {
   const Icon = iconMap[group.icon] || Monitor;

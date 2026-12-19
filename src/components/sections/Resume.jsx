@@ -34,7 +34,7 @@ export default function Resume() {
 
       <div className="relative max-w-5xl mx-auto px-6 lg:px-8">
         <SectionHeading
-          title="My CV"
+          title="My Resume"
           subtitle="Download or preview my full resume below."
         />
 
@@ -88,7 +88,7 @@ export default function Resume() {
                 {personalInfo.title}
               </h3>
               <p className="text-white/50 font-body text-sm leading-relaxed">
-                My resume covers my full professional background, including roles, projects, certifications, and education. Last updated {new Date().toLocaleDateString("en-US", { month: "long", year: "numeric" })}.
+                My resume covers my full professional background, including roles, projects, certifications, and education.
               </p>
             </div>
 
@@ -129,10 +129,6 @@ export default function Resume() {
                 </div>
               ))}
             </div>
-
-            <p className="text-white/30 font-mono text-xs text-center">
-              Resume file path: <code className="text-primary/70">{personalInfo.resumeFile}</code>
-            </p>
           </AnimatedContainer>
         </div>
       </div>

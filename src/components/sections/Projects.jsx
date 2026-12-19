@@ -12,7 +12,7 @@ export default function Projects() {
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <SectionHeading
-          title="Featured Projects"
+          title="My Works"
           subtitle="A selection of my most impactful work — from SaaS platforms to open-source tools."
         />
 

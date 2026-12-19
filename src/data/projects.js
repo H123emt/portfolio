@@ -300,4 +300,47 @@ export const projects = [
       screenshots: [],
     },
   },
+  {
+    id: "sudoku-studio",
+    title: "Sudoku Studio",
+    description:
+      "A classic, distraction-free Sudoku puzzle game featuring multiple difficulty levels (Easy, Medium, Hard, Expert), pencil notes, undo/redo history, hints, mistake tracking, and a live game timer.",
+
+    technologies: [
+      "React.js",
+      "Tailwind CSS",
+      "HTML",
+      "CSS",
+    ],
+
+    image: "/sudoku.jpg",
+    github: "https://github.com/H123emt/sudoku",
+    liveDemo: null,
+    featured: true,
+    detailedContent: {
+      overview:
+        "Sudoku Studio is an interactive, distraction-free Sudoku web application built with React, Tailwind CSS, HTML, and CSS. It offers a clean dark-themed interface with multiple difficulty modes and helpful solving tools for both casual and experienced players.",
+
+      problem:
+        "Many online Sudoku games are cluttered with ads, lack essential solving aids like pencil notes and undo/redo history, or offer poor responsiveness across screen sizes.",
+
+      solution:
+        "Created a focused, responsive Sudoku game with four difficulty levels (Easy, Medium, Hard, Expert), a pencil-notes mode, undo/redo controls, limited hints, mistake tracking, and remaining-number indicators.",
+
+      architecture:
+        "Built with React.js for component-driven board state, move history, and puzzle validation, styled with Tailwind CSS, HTML, and custom CSS for a crisp, responsive 9x9 grid layout.",
+
+      features: [
+        "Four difficulty levels: Easy, Medium, Hard, and Expert",
+        "Undo, Redo, and Erase move controls",
+        "Pencil Notes mode for candidate numbers",
+        "Hint system and mistake counter (0/3)",
+        "Live timer with pause support",
+        "Number pad displaying remaining digit counts",
+        "Clean, distraction-free responsive UI with theme toggle",
+        "Built with React.js, Tailwind CSS, HTML, and CSS",
+      ],
+      screenshots: [],
+    },
+  },
 ];

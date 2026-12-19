@@ -103,49 +103,6 @@ export default function About() {
                 </p>
               </AnimatedContainer>
             ))}
-
-            <AnimatedContainer
-              preset="fadeUp"
-              delay={0.4}
-              className="flex flex-col gap-3 mt-2 sm:mt-4"
-            >
-              <SocialCard
-                icon={Linkedin}
-                label="LinkedIn"
-                value={personalInfo.social.linkedin.replace(
-                  "https://linkedin.com/in/",
-                  ""
-                )}
-                href={personalInfo.social.linkedin}
-                color="bg-blue-600/80"
-              />
-
-              <SocialCard
-                icon={Github}
-                label="GitHub"
-                value={personalInfo.social.github.replace(
-                  "https://github.com/",
-                  ""
-                )}
-                href={personalInfo.social.github}
-                color="bg-white/10"
-              />
-
-              <SocialCard
-                icon={Mail}
-                label="Email"
-                value={personalInfo.email}
-                href={`mailto:${personalInfo.email}`}
-                color="bg-primary/80"
-              />
-
-              <SocialCard
-                icon={MapPin}
-                label="Location"
-                value={personalInfo.location}
-                color="bg-accent/80"
-              />
-            </AnimatedContainer>
           </div>
 
           {/* Right Side */}
@@ -179,6 +136,50 @@ export default function About() {
             </AnimatedContainer>
           </div>
         </div>
+
+        {/* Centered Social / Info Cards */}
+        <AnimatedContainer
+          preset="fadeUp"
+          delay={0.4}
+          className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-10 sm:mt-12 max-w-5xl mx-auto"
+        >
+          <SocialCard
+            icon={Linkedin}
+            label="LinkedIn"
+            value={personalInfo.social.linkedin.replace(
+              "https://linkedin.com/in/",
+              ""
+            )}
+            href={personalInfo.social.linkedin}
+            color="bg-blue-600/80"
+          />
+
+          <SocialCard
+            icon={Github}
+            label="GitHub"
+            value={personalInfo.social.github.replace(
+              "https://github.com/",
+              ""
+            )}
+            href={personalInfo.social.github}
+            color="bg-white/10"
+          />
+
+          <SocialCard
+            icon={Mail}
+            label="Email"
+            value={personalInfo.email}
+            href={`mailto:${personalInfo.email}`}
+            color="bg-primary/80"
+          />
+
+          <SocialCard
+            icon={MapPin}
+            label="Location"
+            value={personalInfo.location}
+            color="bg-accent/80"
+          />
+        </AnimatedContainer>
       </div>
     </section>
   );

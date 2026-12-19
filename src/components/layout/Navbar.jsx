@@ -9,8 +9,7 @@ const NAV_LINKS = [
   { label: "Experience", href: "#experience" },
   { label: "Education", href: "#education" },
   { label: "Projects", href: "#projects" },
-  { label: "Resume", href: "#resume" },
-  { label: "Contact", href: "#contact" },
+  { label: "Resume", href: "#resume" }
 ];
 
 export default function Navbar() {
@@ -78,7 +77,7 @@ export default function Navbar() {
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.97 }}
             >
-              Hire Me
+              Let's Talk
             </motion.button>
           </div>
           <motion.button

@@ -7,7 +7,7 @@ export const personalInfo = {
   tagline: "Building scalable products that matter.",
   summary:
     "I design and build enterprise-grade web applications with a deep focus on performance, accessibility, and developer experience  0-1 year.",
-  email: "hemantasarangi737@example.com",
+  email: "hemantasarangi737@gmail.com",
   location: "Bhubaneswar, Odisha",
   availableForWork: true,
   resumeFile: "/Hemanta_Sarangi_CV.pdf",
@@ -48,18 +48,23 @@ export const skillGroups = [
   {
     category: "Frameworks",
     icon: "Wrench",
-    skills: ["Express js","Laravel", "Spring-Boot"],
+    skills: ["Express js", "Laravel", "Spring-Boot"],
   },
 
   {
-    category: "Tools",
+    category: "Other Tools",
     icon: "Wrench",
-    skills: ["Github", "Figma", "Postman", "VS Code"],
+    skills: ["Github", "Postman", "VS Code", "Manual Deployment"],
+  },
+  {
+    category: "Compatible with AI Tools",
+    icon: "Sparkles",
+    skills: ["Cursor", "Gemini", "Claude"],
   },
 ];
 
 export const experiences = [
-    {
+  {
     id: 1,
     company: "Visital Technologies",
     role: "Full-Stack Developer",
@@ -112,5 +117,108 @@ export const education = [
     institution: "NIIS Institute of Business Administration",
     score: "8.32 CGPA",
     duration: null,
+  },
+];
+
+export const workApproachSteps = [
+  {
+    step: "01",
+    title: "Requirement Analysis",
+    icon: "ClipboardList",
+    points: [
+      "Understand the core problem and target users",
+      "Prioritize MVP features over nice-to-haves",
+      "Define performance, security, and responsive goals",
+    ],
+  },
+  {
+    step: "02",
+    title: "Planning & System Design",
+    icon: "Layers",
+    points: [
+      "Select the right frontend, backend, and database stack",
+      "Design database schemas and entity relationships",
+      "Plan API endpoints and authentication flows",
+    ],
+  },
+  {
+    step: "03",
+    title: "UI/UX Design (If Required)",
+    icon: "Palette",
+    points: [
+      "Create Figma wireframes and user journey flows",
+      "Define layout, color palette, and typography",
+      "Ensure mobile and desktop responsiveness early",
+    ],
+  },
+  {
+    step: "04",
+    title: "Project Setup",
+    icon: "GitBranch",
+    points: [
+      "Initialize Git repository and branching workflow",
+      "Configure linters, formatters, and .gitignore",
+      "Set up environment variables for secrets",
+    ],
+  },
+  {
+    step: "05",
+    title: "Backend & Database",
+    icon: "Server",
+    points: [
+      "Configure database models and seed data",
+      "Build REST APIs with validation and error handling",
+      "Implement secure authentication and authorization",
+    ],
+  },
+  {
+    step: "06",
+    title: "Frontend Integration",
+    icon: "Code2",
+    points: [
+      "Build reusable components, pages, and routing",
+      "Integrate APIs and manage application state",
+      "Handle loading, empty, and error states cleanly",
+    ],
+  },
+  {
+    step: "07",
+    title: "Testing & QA",
+    icon: "CheckCircle2",
+    points: [
+      "Test core flows, edge cases, and invalid inputs",
+      "Verify responsiveness across all screen sizes",
+      "Resolve bugs and inspect console/network logs",
+    ],
+  },
+  {
+    step: "08",
+    title: "Security & Optimization",
+    icon: "ShieldCheck",
+    points: [
+      "Verify no API keys or secrets are exposed",
+      "Optimize images, bundle size, and DB queries",
+      "Run production builds to catch issues early",
+    ],
+  },
+  {
+    step: "09",
+    title: "Deployment & Hosting",
+    icon: "Rocket",
+    points: [
+      "Deploy database, backend, and frontend services",
+      "Configure production env variables and CORS",
+      "Test the live deployed URL end-to-end",
+    ],
+  },
+  {
+    step: "10",
+    title: "Maintenance",
+    icon: "Wrench",
+    points: [
+      "Monitor runtime logs and application health",
+      "Ship timely bug fixes and security updates",
+      "Iterate on features using user feedback",
+    ],
   },
 ];
